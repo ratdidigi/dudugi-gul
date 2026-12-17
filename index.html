@@ -11,7 +11,7 @@ const PROJECTS = [
 {id:'rhythm',name:'페어 요약 메이커',subtitle:'',symbol:'✦',color:'#dce9ff',ink:'#3459ac',url:'https://ratdidigi.github.io/pair-maker/',description:''},
 {id:'motif',name:'모티브 메이커',subtitle:'',symbol:'▦',color:'#e7e8dc',ink:'#536044',url:'https://ratdidigi.github.io/motif-cctv-maker/',description:''},
 {id:'mole',name:'가챠 프로필 메이커',subtitle:'',symbol:'●',color:'#e9d8c4',ink:'#79583e',url:'https://ratdidigi.github.io/halloshift-card/',description:''},
-{id:'mole',name:'격투게임 페어틀 메이커',subtitle:'',symbol:'⇛',color:'#e9d8c4',ink:'#79583e',url:'https://ratdidigi.github.io/select-maker/',description:''}
-];
+{id:'mole',name:'격투게임 페어틀 메이커',subtitle:'',symbol:'⇛',color:'#e9d8c4',ink:'#79583e',url:'https://ratdidigi.github.io/select-maker/',description:''},
+{id:'mole',name:'미연시 메이커',subtitle:'',symbol:'♡',color:'#e9d8c4',ink:'#79583e',url:'https://ratdidigi.github.io/scene-maker/',description:''}];
 // ===== 아래는 자동 렌더링 코드 =====
 const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const icon=p=>`<div class="appIcon" style="--bg:${esc(p.color)};--ink:${esc(p.ink)}">${p.icon?`<img src="${esc(p.icon)}" alt="">`:esc(p.symbol)}</div>`;function render(){let list=PROJECTS;$('apps').innerHTML=list.map(p=>`<article class="app">${icon(p)}<div class="info"><div class="name">${esc(p.name)}</div><div class="desc">${esc(p.subtitle)}</div></div>${p.url?`<a class="get" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">보기</a>`:`<button class="get" disabled title="링크 미등록">보기</button>`}</article>`).join('')||'<div class="empty">해당하는 앱이 없습니다.</div>'}render();</script></body></html>
